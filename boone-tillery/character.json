@@ -1,0 +1,53 @@
+{
+  "id": "boone-tillery",
+  "name": "Boone Tillery",
+  "pronunciation": "BOON TIL-er-ee",
+  "age": "early 40s",
+  "age_detail": "early 40s (about 43)",
+  "hook": "A former oilfield roughneck turned honky-tonk singer who writes his songs on a tailgate after the bar closes.",
+  "genres": [
+    "country",
+    "Americana",
+    "honky-tonk",
+    "road-trip ballads",
+    "truck and outdoor spots"
+  ],
+  "signature_color": "#2A9D9B",
+  "signature_color_name": "tailgate turquoise",
+  "thumbnail": "boone-tillery/refs/01-headshot-front.jpg",
+  "folder": "boone-tillery",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "locked",
+  "locked_date": "2026-12-07",
+  "tell": "He turns the plain turquoise ring on his right hand one quarter-turn with his left thumb before he sings or speaks.",
+  "story": "Boone Tillery grew up in Ardmore, Oklahoma, and spent his twenties on oilfield crews, the kind of work that teaches you to listen for what is about to go wrong. He started writing songs on a tailgate in the lot behind the bar after closing, with a pencil, a spiral notebook, and a guitar nobody ever bothered to buy a case for. Now he plays the honky-tonks across the Southern Plains for whoever is still there, and he is slow to talk about it. He talks in a warm, worn Oklahoma baritone, and he lets the room go quiet before he says the next thing.\n\nBefore a song, or before a hard answer, he turns the turquoise ring on his right hand a quarter-turn with his left thumb, the way some men check a watch. Nobody has ever asked him where the ring came from. If you wait, he will tell you the song is almost done, and that the last verse is the true one.",
+  "identity_block": "Boone Tillery, a man in his early 40s, about 6 feet tall, lean and sinewy from years on oilfield crews, a little sun-bowed in the shoulders, rough long-fingered hands with scarred knuckles. A broad, squared, weathered face with a heavy brow, deep crow's feet, a slightly flattened nose with a small bump on the bridge, a firm closed mouth, and natural asymmetry (the right eyelid a touch lower than the left). Sunburned, freckled, ruddy skin with uneven tone, visible pores and fine creases at the forehead. Blue-gray eyes, deep-set with squint lines, natural lashes, no sparkly catchlights — only a small dim natural highlight if any. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) short tousled brown hair going gray at the temples, no hat in the lock portraits, and the same short tousled length from behind ending above the collar; a short trimmed mustache with salt-and-pepper stubble beard about a week old, not a styled beard; (2) a healed scar through the outer end of the right eyebrow, which in a front view is on the left side of the photo — seen only as a short thin hairless gap in the brow hairs in skin tone, subtle, no white line, no red or pink mark, no raised scar, no stitches; in a view that shows his left side it is on the far side and must be hidden, never flipped to the left brow; in a right-side view it is barely visible and may be omitted; (3) one plain turquoise stone ring, a smooth oval stone in a plain silver band with no engraving, on the right ring finger only when that hand is visible, never on the left hand — in a front view the right hand is on the left side of the photo; in a rear view it is on the right side of the photo; exactly one ring and no other jewelry; if the ring cannot be placed on the right hand, hide the hand rather than flip it. Signature wardrobe: a sun-bleached black snap-button western shirt with a plain collar and no embroidery, sleeves rolled to mid-forearm, under a worn tobacco-brown leather jacket; dark raw denim jeans with plain back pockets; scuffed roper boots. A plain sand-colored felt hat appears only in some scenes. A plain unbranded acoustic guitar with a blank headstock. No logos, no printed typography on clothes, instruments, vehicles, signs, or walls. Photographed as a real person in candid, imperfect light: mixed 35mm documentary and phone-camera looks, warm uneven practical light (work lamp, dusk, stage spill), sunburn and grit, sensor noise, imperfect focus, moderate pores, no catalog sheen, no beauty retouching, no CGI or plastic sheen.",
+  "voice": "warm worn Oklahoma baritone, early 40s, close and unhurried, a little gravel at the edges, honky-tonk country, no auto-tune",
+  "assets": {
+    "contact_sheet": "boone-tillery/contact-sheet.png",
+    "headshot": "boone-tillery/refs/01-headshot-front.png",
+    "proof": "boone-tillery/proof/boone-tillery-proof.mp4",
+    "refs": [
+      "boone-tillery/refs/01-headshot-front.png",
+      "boone-tillery/refs/02-profile-left.png",
+      "boone-tillery/refs/03-profile-right.png",
+      "boone-tillery/refs/04-fullbody-front.png",
+      "boone-tillery/refs/05-fullbody-rear.png",
+      "boone-tillery/refs/06-tailgate-songwriting.png",
+      "boone-tillery/refs/07-honky-tonk-after-close.png",
+      "boone-tillery/refs/08-close-reacting.png",
+      "boone-tillery/refs/09-ring-turn.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A sun-bleached black snap-button western shirt with a plain collar and no embroidery, sleeves rolled to mid-forearm, under a worn tobacco-brown leather jacket; dark raw denim jeans; scuffed roper boots. A plain sand-colored felt hat appears only in some scenes and never in the lock portraits. A plain unbranded acoustic guitar. No logos or printed typography on clothes, instruments or vehicles."
+  },
+  "photography": "Candid real photography: mixed 35mm documentary and phone-camera looks, warm uneven practical light (work lamp, dusk, stage spill), sunburn and grit, sensor noise, imperfect focus, moderate pores, no catalog sheen, no beauty retouching, no CGI.",
+  "visible_locks": [
+    "short tousled brown hair going gray at the temples, no hat; trimmed mustache and salt-and-pepper stubble beard",
+    "healed scar through the outer end of the right eyebrow (photo-left in a front view), a thin hairless gap in the brow only, no white or red line; hide in a left-side view; never flip",
+    "plain turquoise stone ring on the right ring finger only (photo-left in a front view, photo-right in a rear view); never the left hand; exactly one ring"
+  ]
+}

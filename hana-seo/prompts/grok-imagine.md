@@ -1,0 +1,13 @@
+# Grok Imagine notes
+
+Built-in image and video generation was used to build this kit. These notes are what helped hold the face, the locks and the grit.
+
+- Generate the 3:4 front headshot first. Use that file as `reference_image_paths` for every later still, and keep the identity block in the prompt. The locked identity still is `refs/01-headshot-front.png`.
+- Ask for a candid real photograph, mixed 35mm documentary and phone-camera looks, warm practical lamp light mixed with dim window light, sensor noise, moderate pores and fine lines, and no catalog or beauty sheen.
+- Portrait views 01–05 are 864×1152 (3:4). In-world views 06–09, which may become video first frames, are 16:9 at 1280×720. Convert to PNG and a quality-85 JPG before a file enters `refs/`.
+- **Locks are written to the image as it is.** In the look test the model put the pencil behind her left ear (photo-right) and the mole cluster on her right cheek (photo-left), the opposite of the first draft. The kit follows the image: pencil behind the left ear, three moles on the right cheek. Always name both sides in the prompt (for example "pencil behind her left ear, the ear at the right of the photo").
+- **Far-side marks.** In the left profile (02) the moles are on the far cheek: say so and prompt "draw no moles on the near cheek". In the right profile (03) the pencil is behind the far ear: say "the pencil is hidden". The model respected both.
+- **Hair.** Keep "low loose bun with flyaway strands, silver-gray swath along the center part". A look-test variant with a blunt bob and the same swath was rejected: do not drift to a bob. The 16:9 stills show the swath thicker than the headshot; treat that as a known soft spot.
+- **Text on gear.** The first control-room window still showed fake labels on tape boxes ("DIOKOE"). Prompt "plain blank cardboard boxes, no printing, no labels, no lettering anywhere". Console and tape-machine panels in 04, 05 and 06 carry tiny unreadable marks at full size; no readable brand or logo is intended, and none should be added.
+- **Headphones.** Plain unbranded black over-ear headphones. With the headphones on her head the pencil sits in her hair above the left earcup; the tell uses the right earcup so the hand never crosses the pencil.
+- Image-to-video: 1080p from a first-frame still, 5 seconds, one action or one short two-beat, one camera move. The tool returned 1920×1056 at 24 fps; scale to height 1080 and crop the sides to 1920×1080, then conform to 30 fps constant frame rate for the cut. Native ambient only, no score. Count arms, hands and fingers on every proof frame.

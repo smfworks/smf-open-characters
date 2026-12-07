@@ -32,6 +32,8 @@ These characters are fictional. They are not portraits of real people.
 | [Amara Blaze](amara-blaze/) | A Grand Rapids diner server who still drives back to Lake Michigan when the shift is ugly. | Slice-of-life, indie shorts | `amara-blaze/` |
 | [Silas Crane](silas-crane/) | A Blue Ridge farrier who still runs a coal forge behind his barn. | Country, Americana, craft, heritage | `silas-crane/` |
 | [Noor Haddad](noor-haddad/) | A late-shift data journalist who stays until a number makes sense. | Business, finance, AI news, numbers explainers | `noor-haddad/` |
+| [Boone Tillery](boone-tillery/) | A former oilfield roughneck turned honky-tonk singer who writes his songs on a tailgate after the bar closes. | Country, Americana, honky-tonk, truck and outdoor spots | `boone-tillery/` |
+| [Hana Seo](hana-seo/) | An analog recording engineer who has heard every take and still says "again" until it's true. | Music production, behind the scenes, craft and mastery, mentor roles | `hana-seo/` |
 
 The machine-readable catalog is [`characters.json`](characters.json).
 
@@ -61,4 +63,4 @@ You can keep a character exactly as written, or change wardrobe, setting, and ag
 
 ## Status
 
-The catalog has eight locked characters. Marisol Vey, Theo Banks, Juniper Hale, Dr. Iris Okafor and Kip Morrow were locked on 22 Nov 2026. Amara Blaze was locked on 23 Nov 2026. Silas Crane and Noor Haddad were locked on 25 Nov 2026. Later kits start from the notes in [`LESSONS.md`](LESSONS.md).
+The catalog has ten characters. Marisol Vey, Theo Banks, Juniper Hale, Dr. Iris Okafor and Kip Morrow were locked on 22 Nov 2026. Amara Blaze was locked on 23 Nov 2026. Silas Crane and Noor Haddad were locked on 25 Nov 2026. Boone Tillery and Hana Seo were locked on 7 Dec 2026. Later kits start from the notes in [`LESSONS.md`](LESSONS.md).

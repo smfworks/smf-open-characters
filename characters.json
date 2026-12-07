@@ -3,7 +3,7 @@
   "created_by": "SMF Works",
   "license": "CC0-1.0",
   "credit": "optional",
-  "status": "catalog has eight locked characters",
+  "status": "catalog has ten characters",
   "characters": [
     {
       "id": "marisol-vey",
@@ -148,6 +148,44 @@
       "folder": "noor-haddad",
       "status": "locked",
       "locked_date": "2026-11-25"
+    },
+    {
+      "id": "boone-tillery",
+      "name": "Boone Tillery",
+      "pronunciation": "BOON TIL-er-ee",
+      "age": "early 40s",
+      "hook": "A former oilfield roughneck turned honky-tonk singer who writes his songs on a tailgate after the bar closes.",
+      "genres": [
+        "country",
+        "Americana",
+        "honky-tonk",
+        "road-trip ballads",
+        "truck and outdoor spots"
+      ],
+      "signature_color": "#2A9D9B",
+      "thumbnail": "boone-tillery/refs/01-headshot-front.jpg",
+      "folder": "boone-tillery",
+      "status": "locked",
+      "locked_date": "2026-12-07"
+    },
+    {
+      "id": "hana-seo",
+      "name": "Hana Seo",
+      "pronunciation": "HAH-nah SUH",
+      "age": "50s",
+      "hook": "An analog recording engineer who has heard every take and still says \"again\" until it's true.",
+      "genres": [
+        "music production",
+        "behind the scenes",
+        "craft and mastery",
+        "podcasts and audio explainers",
+        "mentor roles"
+      ],
+      "signature_color": "#B8336A",
+      "thumbnail": "hana-seo/refs/01-headshot-front.jpg",
+      "folder": "hana-seo",
+      "status": "locked",
+      "locked_date": "2026-12-07"
     }
   ]
 }

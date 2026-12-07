@@ -1,0 +1,53 @@
+{
+  "id": "hana-seo",
+  "name": "Hana Seo",
+  "pronunciation": "HAH-nah SUH",
+  "age": "50s",
+  "age_detail": "50s (about 55)",
+  "hook": "An analog recording engineer who has heard every take and still says \"again\" until it's true.",
+  "genres": [
+    "music production",
+    "behind the scenes",
+    "craft and mastery",
+    "podcasts and audio explainers",
+    "mentor roles"
+  ],
+  "signature_color": "#B8336A",
+  "signature_color_name": "cable magenta",
+  "thumbnail": "hana-seo/refs/01-headshot-front.jpg",
+  "folder": "hana-seo",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "locked",
+  "locked_date": "2026-12-07",
+  "tell": "She slides one earcup of her headphones off her right ear with two fingers and tilts her head, listening, before she speaks.",
+  "story": "Hana Seo was born in Koreatown, Los Angeles, learned to splice tape from a grandmother's neighbor who repaired radios, and now runs a one-room analog studio in a converted feed store outside Austin, Texas. The room smells of warm dust and solder. There is a console older than she is, a wall of patch cables she can trace blind, and a sign nobody has ever hung that would say the same thing as her whole method: again. She talks in a dry, low, unhurried voice, and she does not praise a take that is merely good.\n\nBefore she says anything about a recording she slides one earcup off her right ear with two fingers and tilts her head, listening to the room instead of the speaker. If she says it is fine, it is fine. If she says again, you already knew.",
+  "identity_block": "Hana Seo, a Korean-American woman in her 50s, about 5 feet 5 inches tall, slight and straight-backed, long steady fingers with short unpolished nails. A long, narrow face with high defined cheekbones, a straight nose, a calm closed mouth, fine laugh lines and forehead lines, and natural asymmetry (the left brow sitting a touch higher). Natural warm tan skin with uneven tone, visible pores and fine lines, no makeup look. Dark-brown eyes, steady and attentive, natural lashes, no sparkly catchlights — only a small dim natural highlight if any. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) black hair going steel-gray, parted in the center with a wide silver-gray swath along the part, strongest on her left side (the right side of the photo in a front view), pulled into a low loose bun at the nape with flyaway strands escaping at the temples and neck — not cut into a bob, not solid black, not solid white; (2) a small loose cluster of three tiny dark moles on her right cheek below the eye, which in a front view is on the left side of the photo — visible in a right-side view, hidden in a left-side view, never mirrored to the left cheek; if the moles cannot be placed on the right cheek, hide them rather than flip them; (3) a plain pencil tucked behind her left ear, which in a front view is on the right side of the photo, the point angled up and out — visible in a left-side view, hidden in a right-side view; with headphones on it sits in her hair just above the left earcup; if it cannot be placed behind the left ear, hide it rather than flip it. Signature wardrobe: a charcoal wool cardigan over a black tee, a loosely knotted plain magenta cotton scarf, dark work trousers, black leather clogs, and plain unbranded black over-ear headphones worn around her neck or on her head. No logos, no printed typography on clothes, headphones, tape boxes, or gear. Photographed as a real person in candid, imperfect light: mixed 35mm documentary and phone-camera looks, warm practical lamp light mixed with dim window light in a cluttered analog studio, sensor noise, imperfect focus, moderate pores and fine lines, no catalog sheen, no beauty retouching, no CGI or plastic sheen.",
+  "voice": "dry low alto, mid 50s, American, calm and unhurried, close and exact, no vocal fry theatrics, no auto-tune",
+  "assets": {
+    "contact_sheet": "hana-seo/contact-sheet.png",
+    "headshot": "hana-seo/refs/01-headshot-front.png",
+    "proof": "hana-seo/proof/hana-seo-proof.mp4",
+    "refs": [
+      "hana-seo/refs/01-headshot-front.png",
+      "hana-seo/refs/02-profile-left.png",
+      "hana-seo/refs/03-profile-right.png",
+      "hana-seo/refs/04-fullbody-front.png",
+      "hana-seo/refs/05-fullbody-rear.png",
+      "hana-seo/refs/06-console-desk.png",
+      "hana-seo/refs/07-control-room-window.png",
+      "hana-seo/refs/08-close-reacting.png",
+      "hana-seo/refs/09-earcup-listen.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A charcoal wool cardigan over a black tee, a loosely knotted plain magenta cotton scarf, dark work trousers, black leather clogs. Plain, unbranded black over-ear headphones worn around her neck or on her head. A plain pencil tucked behind her left ear. No logos or printed typography on clothes, headphones, tape boxes or gear."
+  },
+  "photography": "Candid real photography: mixed 35mm documentary and phone-camera looks, warm practical lamp light mixed with dim window light in a cluttered analog studio, sensor noise, imperfect focus, moderate pores and fine lines, no catalog sheen, no beauty retouching, no CGI.",
+  "visible_locks": [
+    "black hair going steel-gray with a wide silver-gray swath along the center part, low loose bun with flyaway strands",
+    "three tiny dark moles in a loose cluster on the right cheek below the eye (photo-left in a front view); hide in a left-side view; never flip",
+    "plain pencil behind the left ear (photo-right in a front view); hide in a right-side view; never flip"
+  ]
+}
