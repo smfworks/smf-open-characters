@@ -1,0 +1,56 @@
+{
+  "id": "dev-malik",
+  "name": "Dev Malik",
+  "pronunciation": "DEV MAH-lik",
+  "age": "early 30s",
+  "age_detail": "early 30s (about 32)",
+  "hook": "A night-shift paramedic who keeps his voice low and steady when everyone else is shouting.",
+  "genres": [
+    "medical and emergency drama",
+    "urban night",
+    "documentary",
+    "public-service and safety explainers",
+    "calm narration"
+  ],
+  "signature_color": "#7A3E9D",
+  "signature_color_name": "night-shift plum",
+  "thumbnail": "dev-malik/refs/01-headshot-front.jpg",
+  "folder": "dev-malik",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "locked",
+  "face_locked_date": "2026-12-16",
+  "tell": "He clicks his plum-colored pen once with his right thumb before he speaks or writes on the run sheet.",
+  "story": "Dev Malik grew up in Queens, the oldest of three, the kid who translated for the neighbors and carried the groceries up four flights. He has worked nights on an ambulance for eight years now, and he has learned that the calmest voice in a room is usually the one that gets listened to. He keeps it low and even, whether he is kneeling on a wet sidewalk or talking a grandmother through a fall in her kitchen. Between calls he drinks deli coffee in the passenger seat and watches the rain on the windshield, and he never says much about the bad ones.\n\nBefore he answers a hard question, or before he writes on the run sheet, he clicks his plum-colored pen once with his thumb. Partners tease him about the pen. He has had the same kind for years, and he says the click is how he tells his hands the shift has started.",
+  "identity_block": "Dev Malik, a South Asian man in his early 30s (about 32), about 5 feet 10, medium build with solid shoulders, warm brown skin with uneven tone, visible pores and faint under-eye shadows from night shifts. An oval face with a straight nose, slightly heavy dark brows, dark brown eyes with natural lashes and only a small dim natural highlight, a closed relaxed mouth with natural, slightly off-white teeth when he smiles. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) short dark tight curly hair cropped on top and faded short at the sides and back, the same short length from behind, with a short full black beard kept neat and close; (2) a plain dark navy softshell jacket zipped to mid-chest over a heather-gray crew tee, with no name tag, no patches, no badges, no reflective lettering and no logos; (3) a plain black watch on his left wrist only, never on the right. Signature accent: a plain plum-colored retractable pen with no printing. Dark navy work trousers and plain black work boots. Unbranded clipboard with a run sheet that shows no readable text. No logos, no printed typography on clothes, vehicles, signs or walls. Photographed as a real person in candid, imperfect night light: harsh orange sodium lamps, a buzzing fluorescent tube, dash glow or phone flash, handheld 35mm documentary or phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "voice": "low, steady, warm male tenor-baritone, early 30s, New York, unhurried and calm",
+  "assets": {
+    "contact_sheet": "dev-malik/contact-sheet.png",
+    "headshot": "dev-malik/refs/01-headshot-front.png",
+    "proof": "dev-malik/proof/dev-malik-proof.mp4",
+    "refs": [
+      "dev-malik/refs/01-headshot-front.png",
+      "dev-malik/refs/02-profile-left.png",
+      "dev-malik/refs/03-profile-right.png",
+      "dev-malik/refs/04-fullbody-front.png",
+      "dev-malik/refs/05-fullbody-rear.png",
+      "dev-malik/refs/06-ambulance-cab-night.png",
+      "dev-malik/refs/07-corner-deli-4am.png",
+      "dev-malik/refs/08-close-listening.png",
+      "dev-malik/refs/09-run-sheet-pen.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A plain dark navy softshell jacket over a heather-gray crew tee, dark navy work trousers, plain black work boots, a plain black watch on his left wrist. A plain plum-colored retractable pen and an unbranded clipboard. No name tag, no patches, no badges, no reflective lettering, no logos."
+  },
+  "photography": "Candid real photography at night: harsh orange sodium lamps, buzzing fluorescent tubes, red dash glow and wet asphalt; mixed handheld 35mm documentary and phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "visible_locks": [
+    "short dark tight curly hair faded at the sides, short full black beard",
+    "plain dark navy softshell over a heather-gray tee, no name tag, no patches, no badges, no lettering",
+    "plain black watch on his left wrist only"
+  ],
+  "home": "Queens, New York",
+  "occupation": "night-shift paramedic",
+  "locked_date": "2026-12-16"
+}

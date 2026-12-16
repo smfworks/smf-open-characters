@@ -1,0 +1,57 @@
+{
+  "id": "hiyori-tanabe",
+  "name": "Hiyori Tanabe",
+  "pronunciation": "hee-YOH-ree tah-NAH-beh",
+  "age": "mid-20s",
+  "age_detail": "mid-20s (about 25)",
+  "hook": "An apprentice bookbinder who believes a well-repaired book deserves a second life, and takes her time giving it one.",
+  "genres": [
+    "gentle slice-of-life",
+    "craft and mastery",
+    "Japanese settings",
+    "quiet documentary",
+    "literary and reflective pieces",
+    "calm explainers"
+  ],
+  "signature_color": "#7FB3D5",
+  "signature_color_name": "pale sky blue",
+  "thumbnail": "hiyori-tanabe/refs/01-headshot-front.jpg",
+  "folder": "hiyori-tanabe",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "locked",
+  "face_locked_date": "2026-12-16",
+  "tell": "She presses one palm flat on a closed book's cover, once, before she speaks.",
+  "story": "Hiyori Tanabe grew up above her family's tiny stationery shop in Kyoto, where she spent rainy afternoons gluing paper samples into little notebooks. After art school she apprenticed with an old bookbinder on a quiet lane near the river, a workshop that repairs torn family albums, temple registers and dog-eared novels instead of throwing them away. She is quiet with customers, exact with thread and paste, and happiest when a book that was falling apart closes flat again. In winter she walks home along the river under bare willows, still smelling faintly of paste and linen.\n\nBefore she tells a customer what a book will need, she lays one palm flat on its closed cover and presses once, as if she is asking the book first. Her teacher says she will be a good binder when she stops doing it. She does not think she will stop.",
+  "identity_block": "Hiyori Tanabe, a Japanese woman in her mid-20s (about 25), about 5 feet 3, slight build, careful hands with short unpainted nails. An oval face with soft cheekbones, a small straight nose, dark brown eyes with natural lashes and only a small dim natural highlight, a closed calm mouth. Light skin with faint freckles across the nose and cheeks, uneven tone, visible pores and peach fuzz, no makeup sheen. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) long dark brown hair well past the shoulders with soft curtain bangs parted in the middle and loose natural waves, the same length from behind, ending at the middle of her back; (2) a pale pink knit cardigan over a cream collared shirt; (3) a pale sky-blue linen apron in workshop views. A plain dark long skirt and simple flat shoes; a plain charcoal wool coat outdoors. Props: bone folder, paste brush, linen thread, curved needle, plain cloth-bound books with blank covers and spines. No logos, no readable text on books, labels, signs or walls. Photographed as a real person in candid, imperfect light: gray winter window light, a warm desk lamp, overcast riverside daylight, handheld 35mm documentary or phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "voice": "soft clear female mezzo, mid-20s, quiet and exact, a little breath",
+  "assets": {
+    "contact_sheet": "hiyori-tanabe/contact-sheet.png",
+    "headshot": "hiyori-tanabe/refs/01-headshot-front.png",
+    "proof": "hiyori-tanabe/proof/hiyori-tanabe-proof.mp4",
+    "refs": [
+      "hiyori-tanabe/refs/01-headshot-front.png",
+      "hiyori-tanabe/refs/02-profile-left.png",
+      "hiyori-tanabe/refs/03-profile-right.png",
+      "hiyori-tanabe/refs/04-fullbody-front.png",
+      "hiyori-tanabe/refs/05-fullbody-rear.png",
+      "hiyori-tanabe/refs/06-sewing-spine.png",
+      "hiyori-tanabe/refs/07-river-path-winter.png",
+      "hiyori-tanabe/refs/08-close-listening.png",
+      "hiyori-tanabe/refs/09-palm-on-cover.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A pale pink knit cardigan over a cream collared shirt, a pale sky-blue linen apron in the workshop, a plain dark long skirt and simple flat shoes, a plain charcoal wool coat outdoors. Plain cloth-bound books with blank covers. No logos or readable text."
+  },
+  "photography": "Candid real photography: gray winter window light, a warm desk lamp, overcast riverside daylight; mixed handheld 35mm documentary and phone-camera looks, sensor noise, imperfect focus, faint freckles and moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "visible_locks": [
+    "long dark brown hair with curtain bangs and loose waves, ending mid-back",
+    "pale pink knit cardigan over a cream collared shirt",
+    "pale sky-blue linen apron in workshop views"
+  ],
+  "home": "Kyoto, Japan",
+  "occupation": "apprentice bookbinder",
+  "locked_date": "2026-12-16"
+}

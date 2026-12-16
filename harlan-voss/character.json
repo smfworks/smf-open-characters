@@ -1,0 +1,56 @@
+{
+  "id": "harlan-voss",
+  "name": "Harlan Voss",
+  "pronunciation": "HAR-lun VOSS",
+  "age": "mid-50s",
+  "age_detail": "mid-50s (about 55)",
+  "hook": "A Lake Superior commercial fisherman who reads the weather better than the forecast and comes in when the lake tells him to.",
+  "genres": [
+    "working-waterfront drama",
+    "documentary",
+    "outdoor and heritage",
+    "Great Lakes and cold-weather stories",
+    "quiet character pieces"
+  ],
+  "signature_color": "#3F5C3A",
+  "signature_color_name": "pine green",
+  "thumbnail": "harlan-voss/refs/01-headshot-front.jpg",
+  "folder": "harlan-voss",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "locked",
+  "face_locked_date": "2026-12-16",
+  "tell": "He pulls his navy knit watch cap off and holds it in one hand before he speaks.",
+  "story": "Harlan Voss has fished Lake Superior out of Duluth since he was old enough to coil a line on his father's boat. He sets gill nets for lake herring from a small, weathered tug, and he goes out in the gray, cold hours when the water is flat and the light is thin. He does not trust a forecast he cannot see. He watches the color of the sky over the breakwater, the way the swells stack up, and the gulls, and he comes in when the lake tells him to, even if the radio says it will hold.\n\nWhen he has something to say that he means, he pulls off his navy knit watch cap and holds it in one hand, the way his father did at the dock when a boat did not come back. Younger crews on the harbor know that when Harlan takes his cap off, they should listen.",
+  "identity_block": "Harlan Voss, a white man in his mid-50s (about 55), about 6 feet tall, lean and rangy with slightly stooped shoulders, big weathered hands. A long, narrow, deeply lined face with a high forehead, a strong straight nose, hollow cheeks, pale blue-gray eyes with squint lines and only a small dim natural highlight, and a closed, serious mouth. Windburned, ruddy, deeply creased skin with uneven tone, broken capillaries on the cheeks and visible pores. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) a navy ribbed knit watch cap with a folded brim, worn in every portrait, over short graying brown hair that shows at the ears and nape; (2) a short graying beard and mustache, about two weeks of growth, gray at the chin; (3) a faded olive canvas work jacket over a thick charcoal wool turtleneck sweater. Dark work trousers and dark green rubber boots. Unbranded nets, buoys and a weathered small fishing tug with no lettering on the hull. No logos, no printed typography on clothes, boats, buoys or signs. Photographed as a real person in candid, imperfect light: flat gray overcast lake light, wind, cold spray, a wheelhouse window, handheld 35mm documentary or phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "voice": "dry, low male baritone, mid-50s, Upper Midwest, few words, weathered",
+  "assets": {
+    "contact_sheet": "harlan-voss/contact-sheet.png",
+    "headshot": "harlan-voss/refs/01-headshot-front.png",
+    "proof": "harlan-voss/proof/harlan-voss-proof.mp4",
+    "refs": [
+      "harlan-voss/refs/01-headshot-front.png",
+      "harlan-voss/refs/02-profile-left.png",
+      "harlan-voss/refs/03-profile-right.png",
+      "harlan-voss/refs/04-fullbody-front.png",
+      "harlan-voss/refs/05-fullbody-rear.png",
+      "harlan-voss/refs/06-hauling-net.png",
+      "harlan-voss/refs/07-breakwater-dawn.png",
+      "harlan-voss/refs/08-wheelhouse-listening.png",
+      "harlan-voss/refs/09-cap-tell.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A faded olive canvas work jacket over a thick charcoal wool turtleneck sweater, dark work trousers, dark green rubber boots, a navy ribbed knit watch cap with a folded brim, work gloves on deck. Unbranded nets and buoys; no lettering on the boat. No logos."
+  },
+  "photography": "Candid real photography on the water: flat gray overcast light, wind and spray, salt-streaked wheelhouse windows; mixed handheld 35mm documentary and phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "visible_locks": [
+    "navy ribbed knit watch cap with a folded brim over short graying brown hair",
+    "short graying beard and mustache, about two weeks of growth",
+    "faded olive canvas work jacket over a charcoal wool turtleneck sweater"
+  ],
+  "home": "Duluth, Minnesota",
+  "occupation": "Lake Superior commercial fisherman",
+  "locked_date": "2026-12-16"
+}

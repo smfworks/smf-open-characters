@@ -3,7 +3,7 @@
   "created_by": "SMF Works",
   "license": "CC0-1.0",
   "credit": "optional",
-  "status": "catalog has ten characters",
+  "status": "catalog has fourteen characters",
   "characters": [
     {
       "id": "marisol-vey",
@@ -186,6 +186,84 @@
       "folder": "hana-seo",
       "status": "locked",
       "locked_date": "2026-12-07"
+    },
+    {
+      "id": "dev-malik",
+      "name": "Dev Malik",
+      "pronunciation": "DEV MAH-lik",
+      "age": "early 30s",
+      "hook": "A night-shift paramedic who keeps his voice low and steady when everyone else is shouting.",
+      "genres": [
+        "medical and emergency drama",
+        "urban night",
+        "documentary",
+        "public-service and safety explainers",
+        "calm narration"
+      ],
+      "signature_color": "#7A3E9D",
+      "thumbnail": "dev-malik/refs/01-headshot-front.jpg",
+      "folder": "dev-malik",
+      "status": "locked",
+      "locked_date": "2026-12-16"
+    },
+    {
+      "id": "luz-herrera",
+      "name": "Luz Herrera",
+      "pronunciation": "LOOZ eh-RREH-rah",
+      "age": "late 60s",
+      "hook": "A neighborhood panadería owner who is up before dawn and knows every regular by the bread they buy.",
+      "genres": [
+        "family drama",
+        "food and craft",
+        "memory and heritage",
+        "gentle documentary",
+        "community stories",
+        "elder roles"
+      ],
+      "signature_color": "#C97B84",
+      "thumbnail": "luz-herrera/refs/01-headshot-front.jpg",
+      "folder": "luz-herrera",
+      "status": "locked",
+      "locked_date": "2026-12-16"
+    },
+    {
+      "id": "harlan-voss",
+      "name": "Harlan Voss",
+      "pronunciation": "HAR-lun VOSS",
+      "age": "mid-50s",
+      "hook": "A Lake Superior commercial fisherman who reads the weather better than the forecast and comes in when the lake tells him to.",
+      "genres": [
+        "working-waterfront drama",
+        "documentary",
+        "outdoor and heritage",
+        "Great Lakes and cold-weather stories",
+        "quiet character pieces"
+      ],
+      "signature_color": "#3F5C3A",
+      "thumbnail": "harlan-voss/refs/01-headshot-front.jpg",
+      "folder": "harlan-voss",
+      "status": "locked",
+      "locked_date": "2026-12-16"
+    },
+    {
+      "id": "hiyori-tanabe",
+      "name": "Hiyori Tanabe",
+      "pronunciation": "hee-YOH-ree tah-NAH-beh",
+      "age": "mid-20s",
+      "hook": "An apprentice bookbinder who believes a well-repaired book deserves a second life, and takes her time giving it one.",
+      "genres": [
+        "gentle slice-of-life",
+        "craft and mastery",
+        "Japanese settings",
+        "quiet documentary",
+        "literary and reflective pieces",
+        "calm explainers"
+      ],
+      "signature_color": "#7FB3D5",
+      "thumbnail": "hiyori-tanabe/refs/01-headshot-front.jpg",
+      "folder": "hiyori-tanabe",
+      "status": "locked",
+      "locked_date": "2026-12-16"
     }
   ]
 }

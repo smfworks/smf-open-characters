@@ -1,0 +1,57 @@
+{
+  "id": "luz-herrera",
+  "name": "Luz Herrera",
+  "pronunciation": "LOOZ eh-RREH-rah",
+  "age": "late 60s",
+  "age_detail": "late 60s (about 68)",
+  "hook": "A neighborhood panadería owner who is up before dawn and knows every regular by the bread they buy.",
+  "genres": [
+    "family drama",
+    "food and craft",
+    "memory and heritage",
+    "gentle documentary",
+    "community stories",
+    "elder roles"
+  ],
+  "signature_color": "#C97B84",
+  "signature_color_name": "dusty rose",
+  "thumbnail": "luz-herrera/refs/01-headshot-front.jpg",
+  "folder": "luz-herrera",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "locked",
+  "face_locked_date": "2026-12-16",
+  "tell": "She dusts the flour off her hands with one slow clap before she speaks.",
+  "story": "Luz Herrera has opened the same small panadería in Santa Fe every morning for longer than most of her customers have been alive. She is in the kitchen by four, when the only light is one bare bulb and the glow of the brick oven, and by the time the sun comes up the conchas are cooling and the coffee is on. She does not need a list. She knows the nurse who takes two bolillos, the boy who saves his coins for an empanada, and the widower who comes in for company more than bread.\n\nWhen someone asks her something that matters, she brings her floured hands together in one slow clap, watches the dust drift through the light, and then she answers. Her granddaughter says it is a way of making people wait. Luz says it is a way of making sure her hands are clean before she says anything true.",
+  "identity_block": "Luz Herrera, a Mexican-American woman in her late 60s (about 68), about 5 feet 2, soft and sturdy, strong forearms from decades of kneading. A soft round face with full cheeks, deep smile lines and crow's feet, a broad nose, dark brown eyes with natural lashes and only a small dim natural highlight, warm brown skin with freckles, age spots, uneven tone and visible pores. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) silver-gray hair pulled back into a low bun at the nape with loose wisps at the temples, and one pair of thin wire reading glasses pushed up on top of her head (one pair only, never on a cord, never a second pair); (2) a faded cream floral cotton blouse with small dusty-rose flowers under a flour-dusted muted sage-green apron; (3) small plain gold stud earrings in both ears. Plain dark slacks and worn black comfortable shoes. Plain unprinted flour sacks, plain wooden peels and plain brown paper bread bags with no readable text. No logos, no printed typography on sacks, bags, signs or walls. Photographed as a real person in candid, imperfect light: one bare bulb, the orange glow of a brick oven, cold blue dawn through a front window, flour hanging in the air, handheld 35mm documentary or phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "voice": "warm low female alto, late 60s, New Mexico, unhurried, a little husk",
+  "assets": {
+    "contact_sheet": "luz-herrera/contact-sheet.png",
+    "headshot": "luz-herrera/refs/01-headshot-front.png",
+    "proof": "luz-herrera/proof/luz-herrera-proof.mp4",
+    "refs": [
+      "luz-herrera/refs/01-headshot-front.png",
+      "luz-herrera/refs/02-profile-left.png",
+      "luz-herrera/refs/03-profile-right.png",
+      "luz-herrera/refs/04-fullbody-front.png",
+      "luz-herrera/refs/05-fullbody-rear.png",
+      "luz-herrera/refs/06-oven-peel-predawn.png",
+      "luz-herrera/refs/07-front-counter-dawn.png",
+      "luz-herrera/refs/08-close-listening.png",
+      "luz-herrera/refs/09-flour-clap.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A faded cream floral cotton blouse with small dusty-rose flowers under a flour-dusted muted sage-green apron, plain dark slacks and worn black comfortable shoes, small plain gold stud earrings, one pair of thin wire reading glasses pushed up on her head. Unprinted flour sacks and plain paper bread bags. No logos or readable text."
+  },
+  "photography": "Candid real photography before dawn: one bare bulb, brick-oven glow, cold blue dawn window light and flour in the air; mixed handheld 35mm documentary and phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "visible_locks": [
+    "silver-gray low bun with loose wisps, one pair of thin wire reading glasses pushed up on her head",
+    "faded cream floral blouse with dusty-rose flowers under a flour-dusted sage-green apron",
+    "small plain gold stud earrings in both ears"
+  ],
+  "home": "Santa Fe, New Mexico",
+  "occupation": "panadería owner",
+  "locked_date": "2026-12-16"
+}
