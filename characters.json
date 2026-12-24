@@ -3,7 +3,7 @@
   "created_by": "SMF Works",
   "license": "CC0-1.0",
   "credit": "optional",
-  "status": "catalog has fourteen characters",
+  "status": "catalog has sixteen characters",
   "characters": [
     {
       "id": "marisol-vey",
@@ -264,6 +264,42 @@
       "folder": "hiyori-tanabe",
       "status": "locked",
       "locked_date": "2026-12-16"
+    },
+    {
+      "id": "camille-laurent",
+      "name": "Camille Laurent",
+      "pronunciation": "kah-MEEL loh-RAHN",
+      "age": "late 30s",
+      "hook": "A Montreal structural architect who checks every load path twice before anyone pours concrete.",
+      "genres": [
+        "architecture and design",
+        "engineering explainers",
+        "urban documentary",
+        "professional promos",
+        "quiet character pieces"
+      ],
+      "signature_color": "#8B1E2D",
+      "thumbnail": "camille-laurent/refs/01-headshot-front.jpg",
+      "folder": "camille-laurent",
+      "status": "review"
+    },
+    {
+      "id": "declan-byrne",
+      "name": "Declan Byrne",
+      "pronunciation": "DEK-lun BURN",
+      "age": "late 40s",
+      "hook": "A Chicago neighborhood boxing trainer who teaches kids to keep their hands up and their heads cool.",
+      "genres": [
+        "sports drama",
+        "documentary",
+        "community and youth stories",
+        "fitness and training",
+        "gritty character pieces"
+      ],
+      "signature_color": "#D4A017",
+      "thumbnail": "declan-byrne/refs/01-headshot-front.jpg",
+      "folder": "declan-byrne",
+      "status": "review"
     }
   ]
 }
