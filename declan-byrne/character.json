@@ -1,0 +1,55 @@
+{
+  "id": "declan-byrne",
+  "name": "Declan Byrne",
+  "pronunciation": "DEK-lun BURN",
+  "age": "late 40s",
+  "age_detail": "late 40s (about 48)",
+  "hook": "A Chicago neighborhood boxing trainer who teaches kids to keep their hands up and their heads cool.",
+  "genres": [
+    "sports drama",
+    "documentary",
+    "community and youth stories",
+    "fitness and training",
+    "gritty character pieces"
+  ],
+  "signature_color": "#D4A017",
+  "signature_color_name": "ring-bell gold",
+  "thumbnail": "declan-byrne/refs/01-headshot-front.jpg",
+  "folder": "declan-byrne",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "review",
+  "face_locked_date": "2026-12-23",
+  "tell": "He taps the vintage silver stopwatch around his neck once with his knuckles before he calls the round.",
+  "story": "Declan Byrne has run a neighborhood boxing gym on Chicago's South Side for twenty years, in an old brick hall with tall factory windows and heavy bags that have been patched more than once. Most of his fighters started as kids with nowhere to go after school. He teaches footwork, patience and how to take a loss without losing your temper, and he believes a good corner talks less and sees more.\n\nWhen a round is about to start, or when he is about to say something a fighter needs to hear, he taps the vintage silver stopwatch around his neck once with his knuckles. The kids in the gym know that one tap means the clock is running, so listen.",
+  "identity_block": "Declan Byrne, a white man in his late 40s (about 48), solid, broad-shouldered, compact build, big hands with taped-looking knuckles. A weathered square face with a strong jaw, a slightly bumped nose bridge, light grey-blue eyes with crow's feet, and a closed, steady mouth. Short grey stubble only, no beard. Ruddy, lined skin with visible pores. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) a close-cropped grey-flecked buzz cut; (2) a dark charcoal pullover hoodie with a ring-bell gold (#D4A017) gym towel draped over his shoulders; (3) a vintage silver mechanical stopwatch on a black lanyard around his neck. Charcoal sweatpants and worn white high-top boxing shoes. Unbranded heavy bags, gloves, hand wraps and ring ropes. No logos, no printed typography on clothes, towels, bags or signs. Photographed as a real person in candid, imperfect light: morning window light through tall dusty factory windows, dust in the air, handheld 35mm documentary or phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "voice": "gravelly, warm male baritone, late 40s, Chicago, plain-spoken, patient",
+  "assets": {
+    "contact_sheet": "declan-byrne/contact-sheet.png",
+    "headshot": "declan-byrne/refs/01-headshot-front.png",
+    "proof": "declan-byrne/proof/declan-byrne-proof.mp4",
+    "refs": [
+      "declan-byrne/refs/01-headshot-front.png",
+      "declan-byrne/refs/02-profile-left.png",
+      "declan-byrne/refs/03-profile-right.png",
+      "declan-byrne/refs/04-fullbody-front.png",
+      "declan-byrne/refs/05-fullbody-rear.png",
+      "declan-byrne/refs/06-wrapping-hands.png",
+      "declan-byrne/refs/07-ring-morning.png",
+      "declan-byrne/refs/08-corner-listening.png",
+      "declan-byrne/refs/09-stopwatch-tell.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "A dark charcoal pullover hoodie, a ring-bell gold (#D4A017) gym towel draped over his shoulders, a vintage silver mechanical stopwatch on a black lanyard, charcoal sweatpants, worn white high-top boxing shoes. Unbranded bags, gloves and wraps; no logos."
+  },
+  "photography": "Candid real photography in an old neighborhood gym: morning window light through tall dusty factory windows, dust in the air, worn brick and wood; mixed handheld 35mm documentary and phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "visible_locks": [
+    "close-cropped grey-flecked buzz cut, short grey stubble only, no beard",
+    "dark charcoal pullover hoodie with a ring-bell gold gym towel over the shoulders",
+    "vintage silver mechanical stopwatch on a black lanyard"
+  ],
+  "home": "Chicago, Illinois",
+  "occupation": "neighborhood boxing trainer"
+}

@@ -38,6 +38,8 @@ These characters are fictional. They are not portraits of real people.
 | [Luz Herrera](luz-herrera/) | A neighborhood panadería owner who is up before dawn and knows every regular by the bread they buy. | Family drama, food and craft, memory and heritage, gentle documentary, community stories, elder roles | `luz-herrera/` |
 | [Harlan Voss](harlan-voss/) | A Lake Superior commercial fisherman who reads the weather better than the forecast and comes in when the lake tells him to. | Working-waterfront drama, documentary, outdoor and heritage, Great Lakes and cold-weather stories, quiet character pieces | `harlan-voss/` |
 | [Hiyori Tanabe](hiyori-tanabe/) | An apprentice bookbinder who believes a well-repaired book deserves a second life, and takes her time giving it one. | Gentle slice-of-life, craft and mastery, Japanese settings, quiet documentary, literary and reflective pieces, calm explainers | `hiyori-tanabe/` |
+| [Camille Laurent](camille-laurent/) | A Montreal structural architect who checks every load path twice before anyone pours concrete. | Architecture and design, engineering explainers, urban documentary, professional promos, quiet character pieces | `camille-laurent/` |
+| [Declan Byrne](declan-byrne/) | A Chicago neighborhood boxing trainer who teaches kids to keep their hands up and their heads cool. | Sports drama, documentary, community and youth stories, fitness and training, gritty character pieces | `declan-byrne/` |
 
 The machine-readable catalog is [`characters.json`](characters.json).
 
@@ -67,4 +69,4 @@ You can keep a character exactly as written, or change wardrobe, setting, and ag
 
 ## Status
 
-The catalog has fourteen characters. Marisol Vey, Theo Banks, Juniper Hale, Dr. Iris Okafor and Kip Morrow were locked on 22 Nov 2026. Amara Blaze was locked on 23 Nov 2026. Silas Crane and Noor Haddad were locked on 25 Nov 2026. Boone Tillery and Hana Seo were locked on 7 Dec 2026. Dev Malik, Luz Herrera, Harlan Voss and Hiyori Tanabe were locked on 16 Dec 2026. Later kits start from the notes in [`LESSONS.md`](LESSONS.md).
+The catalog has sixteen characters. Marisol Vey, Theo Banks, Juniper Hale, Dr. Iris Okafor and Kip Morrow were locked on 22 Nov 2026. Amara Blaze was locked on 23 Nov 2026. Silas Crane and Noor Haddad were locked on 25 Nov 2026. Boone Tillery and Hana Seo were locked on 7 Dec 2026. Dev Malik, Luz Herrera, Harlan Voss and Hiyori Tanabe were locked on 16 Dec 2026. Camille Laurent and Declan Byrne are in review. Later kits start from the notes in [`LESSONS.md`](LESSONS.md).

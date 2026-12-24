@@ -1,0 +1,55 @@
+{
+  "id": "camille-laurent",
+  "name": "Camille Laurent",
+  "pronunciation": "kah-MEEL loh-RAHN",
+  "age": "late 30s",
+  "age_detail": "late 30s (about 38)",
+  "hook": "A Montreal structural architect who checks every load path twice before anyone pours concrete.",
+  "genres": [
+    "architecture and design",
+    "engineering explainers",
+    "urban documentary",
+    "professional promos",
+    "quiet character pieces"
+  ],
+  "signature_color": "#8B1E2D",
+  "signature_color_name": "oxblood",
+  "thumbnail": "camille-laurent/refs/01-headshot-front.jpg",
+  "folder": "camille-laurent",
+  "license": "CC0-1.0",
+  "credit": "optional",
+  "created_by": "SMF Works",
+  "status": "review",
+  "face_locked_date": "2026-12-23",
+  "tell": "She squares the corner of a blueprint or leather notebook with her index and middle fingertips before she gives her answer.",
+  "story": "Camille Laurent designs the bones of buildings in Montreal: steel frames, concrete cores and the connections nobody sees once the walls go up. She trained on old brick warehouses in the east end and now splits her weeks between a brick-walled studio with a drafting table and the muddy sites where her drawings become steel. She does not rush an answer. She reads the drawings the way other people read a face, looking for the one line that does not carry its share.\n\nWhen she is about to give an answer she means, she squares the corner of the blueprint, or of the oxblood leather notebook she keeps on the table, with the tips of her index and middle fingers. Her junior architects have learned that once the corner is square, the answer is coming, and it will be exact.",
+  "identity_block": "Camille Laurent, a woman in her late 30s (about 38), slim build, upright, precise posture, slender hands. A calm, oval face with a straight nose, defined cheekbones, dark hazel-brown eyes with a steady analytical gaze and a closed, composed mouth. Fair skin with light freckles across the nose and cheeks and visible pores. Fictional original face, not a likeness of any real person or celebrity. Three visible locks only: (1) a chin-length dark espresso bob, straight, with a soft side part; (2) thin gold wire-rim rectangular glasses; (3) an oxblood (#8B1E2D) ribbed turtleneck under a tailored dark navy blazer. Dark navy tailored trousers, dark brown leather ankle boots, and an oxblood leather notebook or rolled drawings in hand. Unbranded hard hat, drawing tools and site equipment. No logos, no printed typography on clothes, drawings, helmets or signs. Photographed as a real person in candid, imperfect light: north-facing studio window light, warm late sun on brick, blue-hour dusk on a construction site, handheld 35mm documentary or phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "voice": "calm, clear female alto, late 30s, Montreal English with a light Quebec French colour, measured, precise",
+  "assets": {
+    "contact_sheet": "camille-laurent/contact-sheet.png",
+    "headshot": "camille-laurent/refs/01-headshot-front.png",
+    "proof": "camille-laurent/proof/camille-laurent-proof.mp4",
+    "refs": [
+      "camille-laurent/refs/01-headshot-front.png",
+      "camille-laurent/refs/02-profile-left.png",
+      "camille-laurent/refs/03-profile-right.png",
+      "camille-laurent/refs/04-fullbody-front.png",
+      "camille-laurent/refs/05-fullbody-rear.png",
+      "camille-laurent/refs/06-drafting-table.png",
+      "camille-laurent/refs/07-steel-site-dusk.png",
+      "camille-laurent/refs/08-studio-listening.png",
+      "camille-laurent/refs/09-blueprint-tell.png"
+    ]
+  },
+  "wardrobe_notes": {
+    "rule": "An oxblood (#8B1E2D) ribbed turtleneck under a tailored dark navy blazer, dark navy tailored trousers, dark brown leather ankle boots; thin gold wire-rim rectangular glasses; an oxblood leather notebook indoors and rolled drawings on site; a plain white hard hat on site visits. No logos."
+  },
+  "photography": "Candid real photography in working spaces: north-facing studio window light on brick walls, warm late sun, blue-hour dusk on construction sites; mixed handheld 35mm documentary and phone-camera looks, sensor noise, imperfect focus, moderate pores, no beauty sheen, no airbrush, no CGI.",
+  "visible_locks": [
+    "chin-length dark espresso bob, straight, soft side part",
+    "thin gold wire-rim rectangular glasses",
+    "oxblood ribbed turtleneck under a tailored dark navy blazer"
+  ],
+  "home": "Montreal, Quebec",
+  "occupation": "structural architect"
+}
